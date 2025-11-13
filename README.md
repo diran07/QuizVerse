@@ -1,4 +1,4 @@
-# Hexagon Quiz  
+# QUIZ VERSE 
 A full-stack interactive quiz application with real-time scoring, clean UI, authentication, and result tracking.
 
 ---
@@ -48,7 +48,7 @@ A full-stack interactive quiz application with real-time scoring, clean UI, auth
 
 ## 📂 Project Structure
 
-hexagon-quiz/
+QUIZVERSE/
 │
 ├── frontend/
 │   ├── src/
