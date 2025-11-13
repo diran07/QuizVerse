@@ -70,8 +70,6 @@ hexagon-quiz/
 │
 └── README.md
 
-yaml
-Copy code
 
 ---
 
@@ -92,8 +90,6 @@ Copy code
 
 VITE_API_URL=http://localhost:4000
 
-yaml
-Copy code
 
 ---
 
