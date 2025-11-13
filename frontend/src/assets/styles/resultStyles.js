@@ -1,0 +1,50 @@
+// src/assets/styles/resultStyles.js
+export const resultStyles = {
+  pageContainer: "min-h-screen bg-gray-50 p-6",
+  container: "max-w-6xl mx-auto",
+  header: "flex items-center justify-between mb-6",
+  title: "text-3xl font-bold text-gray-800",
+  filterContainer: "mb-6",
+  filterContent: "flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between",
+  filterButtons: "flex flex-wrap gap-2",
+  filterLabel: "font-medium text-gray-600 mr-2",
+  filterButton:
+    "px-3 py-1.5 rounded-lg text-sm font-medium transition-colors duration-200",
+  filterButtonActive: "bg-blue-600 text-white hover:bg-blue-700",
+  filterButtonInactive: "bg-gray-200 text-gray-800 hover:bg-gray-300",
+  filterStatus: "text-gray-600 text-sm mt-2 sm:mt-0",
+  loadingContainer: "flex flex-col items-center justify-center py-10",
+  loadingSpinner: "w-10 h-10 border-4 border-blue-500 border-t-transparent rounded-full animate-spin",
+  loadingText: "mt-3 text-gray-600",
+  trackSection: "mb-8",
+  trackTitle: "text-xl font-semibold text-gray-700 mb-3",
+  resultsGrid: "grid gap-4 sm:grid-cols-2 lg:grid-cols-3",
+  emptyState: "text-gray-500 text-center py-10",
+  card: "bg-white rounded-2xl shadow p-5 border-l-4 border-blue-500",
+  cardAccent: "absolute top-0 left-0 w-1 h-full bg-blue-500 rounded-l-2xl",
+  cardContent: "relative z-10",
+  cardHeader: "flex justify-between items-center mb-4",
+  cardInfo: "flex items-center gap-3",
+  levelAvatar:
+    "w-10 h-10 flex items-center justify-center text-white font-bold rounded-full",
+  levelBasic: "bg-green-500",
+  levelIntermediate: "bg-yellow-500",
+  levelAdvanced: "bg-red-500",
+  cardText: "flex flex-col",
+  cardTitle: "text-lg font-semibold text-gray-800",
+  cardMeta: "text-gray-500 text-sm",
+  cardPerformance: "text-right",
+  performanceLabel: "text-xs text-gray-500",
+  badgeContainer: "mt-1",
+  badgeExcellent:
+    "inline-block px-2 py-1 text-xs rounded bg-green-100 text-green-700 font-semibold",
+  badgeGood:
+    "inline-block px-2 py-1 text-xs rounded bg-blue-100 text-blue-700 font-semibold",
+  badgeAverage:
+    "inline-block px-2 py-1 text-xs rounded bg-yellow-100 text-yellow-700 font-semibold",
+  badgeNeedsWork:
+    "inline-block px-2 py-1 text-xs rounded bg-red-100 text-red-700 font-semibold",
+  cardStats: "flex justify-between text-sm text-gray-700",
+  statItem: "flex gap-1",
+  statNumber: "font-semibold text-gray-900",
+};
