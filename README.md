@@ -51,24 +51,25 @@ A full-stack interactive quiz application with real-time scoring, clean UI, auth
 hexagon-quiz/
 │
 ├── frontend/
-│ ├── src/
-│ ├── public/
-│ ├── package.json
-│ ├── vite.config.js
-│ └── .gitignore
+│   ├── src/
+│   ├── public/
+│   ├── package.json
+│   ├── vite.config.js
+│   └── .gitignore
 │
 ├── backend/
-│ ├── src/
-│ │ ├── config/
-│ │ ├── controllers/
-│ │ ├── models/
-│ │ ├── routes/
-│ │ └── middleware/
-│ ├── server.js
-│ ├── package.json
-│ └── .gitignore
+│   ├── src/
+│   │   ├── config/
+│   │   ├── controllers/
+│   │   ├── models/
+│   │   ├── routes/
+│   │   └── middleware/
+│   ├── server.js
+│   ├── package.json
+│   └── .gitignore
 │
 └── README.md
+
 
 
 ---
